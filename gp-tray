@@ -306,6 +306,7 @@ class GPTray:
         box.pack_start(hint, False, False, 0)
 
         entry = Gtk.Entry()
+        hint.set_mnemonic_widget(entry)
         entry.set_text(self.cfg.get("portal", ""))
         entry.set_width_chars(34)
         entry.set_placeholder_text("vpn.example.com")
